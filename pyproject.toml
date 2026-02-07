@@ -1,0 +1,16 @@
+[project]
+name = "game-dev-agent"
+version = "0.1.0"
+description = "Multi-agent game development orchestration system using Claude Agents SDK"
+requires-python = ">=3.10"
+dependencies = [
+    "claude-agent-sdk>=0.1.0",
+    "python-dotenv>=1.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["game_dev_agent*"]
